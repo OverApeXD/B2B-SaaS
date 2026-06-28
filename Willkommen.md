@@ -10,3 +10,4 @@ Dieser Vault enthält Notizen, Tools und Recherchen rund um das Thema **B2B SaaS
 ## Ziel
 
 Strukturiertes Wissen aufbauen, um bessere Entscheidungen bei der Tool-Auswahl und Prozessgestaltung zu treffen.
+
